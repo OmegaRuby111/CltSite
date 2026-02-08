@@ -1,0 +1,103 @@
+body {
+    background: linear-gradient(
+      rgba(255,255,255,0.85),
+      rgba(255, 255, 255,0.85)
+    ),url("home_img.jpg");
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    font-size:18px
+}
+
+a { 
+    color: #FF6B35; 
+    text-decoration: none; 
+    font-weight: bold; 
+    transition: all 0.3s; 
+}
+
+a:hover { 
+    color: #e55a2b;
+    text-decoration: underline;
+    text-shadow: 0 0 8px rgba(255,107,53,0.4);
+}
+
+li { 
+    margin-bottom: 15px; 
+    padding: 15px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.95);
+    padding: 15px 30px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+h1,h2,h3,p{
+    margin: 0;
+}
+
+.nav-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #00796B;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+.container{
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    font-size: 18px;
+}
+
+h1 {
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+    color: #0f3d3e;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-top: 40px;
+    color: #145a5c;
+}
+
+p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #333;
+}
+
+
+.IMAGE {
+    width: 100%;
+    overflow: hidden; 
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.IMAGE img {
+    width: 100%;      
+    height: auto;     
+    display: block;   
+}
